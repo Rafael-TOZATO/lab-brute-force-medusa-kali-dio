@@ -2,6 +2,8 @@
 
 ![Banner Animado](./banner-medusa-kali.gif)
 
+<sub>Banner animado em loop infinito · 1200 × 596 px · 12 quadros · GIF otimizado</sub>
+
 # LAB | Brute Force com Medusa e Kali Linux
 
 **Desafio DIO — Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux**
