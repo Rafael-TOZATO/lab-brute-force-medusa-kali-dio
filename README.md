@@ -1,6 +1,6 @@
 <div align="center">
 
-![Banner Animado](./banner-medusa-kali.gif)
+![Banner Animado](./Banner Cyberpunk Kali Linux e Medusa Animado.gif)
 
 <sub>Banner animado em loop infinito · 1200 × 596 px · 12 quadros · GIF otimizado</sub>
 
@@ -144,7 +144,7 @@ Armazene capturas e saídas sanitizadas em `images/`. Remova senhas, tokens, coo
 ```text
 lab-brute-force-medusa-kali-dio/
 ├── README.md
-├── banner-medusa-kali.gif
+├── Banner Cyberpunk Kali Linux e Medusa Animado.gif
 ├── wordlists/
 │   ├── users.txt
 │   └── passwords.txt
