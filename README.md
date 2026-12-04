@@ -4,7 +4,7 @@
   <img src="./Banner%20Cyberpunk%20Kali%20Linux%20e%20Medusa%20Animado.gif" alt="Banner Cyberpunk Kali Linux e Medusa Animado" width="100%" />
 </a>
 
-<sub>Banner animado · 1200 × 596 px · 12 quadros · GIF</sub>
+<sub>Banner animado em loop · 1200 × 596 px · 12 quadros · GIF</sub>
 
 # LAB | Brute Force com Medusa e Kali Linux
 
@@ -80,3 +80,38 @@ Kali Linux             Metasploitable 2
    +---- FTP / SMB --------+
               |
         DVWA local
+
+```
+
+         |
+   DVWA local
+
+---
+
+## 📬 CONTATOS E PERFIS
+
+💻 **PROJECTS & PORTFOLIOS**
+* **App Ecosystem / Dev Hub:**<br>https://tozato-ai-core.vercel.app
+* **Rafael Tozato | Hub Profissional:
+https://rafael-tozato-hub.vercel.app
+🧩 AGENSI.IO
+Creator:
+https://www.agensi.io/creators/rafael-ornelas-tozato
+🐙 CODES & REPOSITORIES
+GitHub:
+https://github.com/Rafael-TOZATO
+✍️ ARTICLES & PUBLICATIONS
+Medium:
+https://medium.com/@ornelas.tozato
+DEV Community:
+https://dev.to/rafaeltozato
+🪟 MICROSOFT LEARN
+Perfil:
+https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
+💼 LINKEDIN
+Perfil Profissional:
+https://www.linkedin.com/in/rafaeltozato81
+📬 CONTACT
+E-mail:
+ornelas.tozato@gmail.com
+
