@@ -23,8 +23,6 @@
 
 </div>
 
----
-
 ## ⚠️ Aviso Legal e Ético
 
 Uso **estritamente educacional** em ambiente virtualizado isolado, configurado em rede **Host-Only**, com sistemas vulneráveis sob controle do responsável pelo laboratório. Não execute testes contra sistemas, contas, redes ou serviços de terceiros. Qualquer avaliação fora do laboratório exige autorização explícita e documentada. Verifique o isolamento antes de cada execução.
@@ -32,8 +30,6 @@ Uso **estritamente educacional** em ambiente virtualizado isolado, configurado e
 **Autor:** Rafael Ornelas Tozato  
 **Posicionamento:** Engenheiro Químico | Garantia da Qualidade & Governança 4.0 | Segurança da Informação & IA Aplicada (*Privacy-First / Offline-First*)  
 **Localidade:** Mauá, SP
-
----
 
 ## Sumário
 
@@ -48,15 +44,11 @@ Uso **estritamente educacional** em ambiente virtualizado isolado, configurado e
 9. [Evidências e Reprodutibilidade](#9-evidências-e-reprodutibilidade)
 10. [Estrutura do Repositório](#10-estrutura-do-repositório)
 
----
-
 ## 1. Objetivo e Escopo
 
 O projeto documenta a utilização do **Kali Linux** e da ferramenta **Medusa** para estudar tentativas automatizadas de autenticação em serviços de laboratório, abrangendo reconhecimento via **Nmap**, avaliação de **FTP**, análise de formulário web **DVWA** e auditoria **SMB**. O objetivo é compreender riscos associados a credenciais fracas, validar evidências com critério técnico e propor controles defensivos.
 
 O desafio DIO propõe duas VMs no **VirtualBox** (**Kali Linux** e **Metasploitable 2**) em rede **Host-Only**, exercícios práticos em FTP, formulário Web DVWA e SMB, wordlists enxutas, validação de acessos e recomendações de mitigação.
-
----
 
 ## 2. Arquitetura VirtualBox / Host-Only
 
@@ -92,26 +84,24 @@ Kali Linux             Metasploitable 2
 
 💻 **PROJECTS & PORTFOLIOS**
 * **App Ecosystem / Dev Hub:**<br>https://tozato-ai-core.vercel.app
-* **Rafael Tozato | Hub Profissional:
-https://rafael-tozato-hub.vercel.app
-🧩 AGENSI.IO
-Creator:
-https://www.agensi.io/creators/rafael-ornelas-tozato
-🐙 CODES & REPOSITORIES
-GitHub:
-https://github.com/Rafael-TOZATO
-✍️ ARTICLES & PUBLICATIONS
-Medium:
-https://medium.com/@ornelas.tozato
-DEV Community:
-https://dev.to/rafaeltozato
-🪟 MICROSOFT LEARN
-Perfil:
-https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
-💼 LINKEDIN
-Perfil Profissional:
-https://www.linkedin.com/in/rafaeltozato81
-📬 CONTACT
-E-mail:
-ornelas.tozato@gmail.com
+* **Rafael Tozato | Hub Profissional:**<br>https://rafael-tozato-hub.vercel.app
+
+🧩 **AGENSI.IO**
+* **Creator:**<br>https://www.agensi.io/creators/rafael-ornelas-tozato
+
+🐙 **CODES & REPOSITORIES**
+* **GitHub:**<br>https://github.com/Rafael-TOZATO
+
+✍️ **ARTICLES & PUBLICATIONS**
+* **Medium:**<br>https://medium.com/@ornelas.tozato
+* **DEV Community:**<br>https://dev.to/rafaeltozato
+
+🪟 **MICROSOFT LEARN**
+* **Perfil:**<br>https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
+
+💼 **LINKEDIN**
+* **Perfil Profissional:**<br>https://www.linkedin.com/in/rafaeltozato81
+
+📬 **CONTACT**
+* **E-mail:**<br>ornelas.tozato@gmail.com
 
